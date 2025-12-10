@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sistema de Agendamentos - Frontend</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><h1>Sistema de Agendamentos</h1></header>
+  <main>
+    <section id="loginSection" class="card">
+      <h2>Login</h2>
+      <input id="loginUser" placeholder="Login">
+      <input id="loginPass" placeholder="Senha" type="password">
+      <button id="btnLogin">Entrar</button>
+      <div id="loginMsg" class="msg"></div>
+    </section>
+
+    <section id="agendaSection" class="card hidden">
+      <h2>Agenda (hoje)</h2>
+      <div class="controls">
+        <input type="date" id="filterDate">
+        <button id="btnLoad">Carregar</button>
+        <button id="btnNew" class="secondary">Novo Agendamento</button>
+      </div>
+      <div id="agendaList"></div>
+    </section>
+
+    <section id="formSection" class="card hidden">
+      <h2>Novo / Editar Agendamento</h2>
+      <label>Cliente</label>
+      <select id="selCliente"></select>
+      <label>Serviço</label>
+      <select id="selServico"></select>
+      <label>Data</label>
+      <input type="date" id="inpData">
+      <label>Horário</label>
+      <input type="time" id="inpHora">
+      <div class="row">
+        <button id="btnSave">Salvar</button>
+        <button id="btnCancel" class="secondary">Cancelar</button>
+      </div>
+      <div id="formMsg" class="msg"></div>
+    </section>
+  </main>
+  <footer>Gerado automaticamente - Etapa 2</footer>
+  <script src="app.js"></script>
+</body>
+</html>
